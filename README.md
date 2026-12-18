@@ -12,7 +12,7 @@ Install Java 21, Fabric Loader 0.16.14 or newer, and Fabric API for Minecraft 1.
 
 ## Build and testing
 
-Run `gradlew.bat build` on Windows with Java 21. The JAR is written to `build/libs`. A dedicated Fabric 1.21.1 server loaded the pack and its recipe and passed synthetic label placement and recovery checks. An automated survival player placed a named label on the test server. Manual interaction with the label and visual client rendering remain unverified.
+Run `gradlew.bat build` on Windows with Java 21. The JAR is written to `build/libs`. A dedicated Fabric 1.21.1 server loaded the pack and its recipe and passed synthetic label placement and recovery checks. An automated survival player placed and recovered a named label on the test server. Visual client rendering and left-click recovery remain unverified.
 
 ## Credits and license
 
