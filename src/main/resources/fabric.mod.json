@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mr_anytag",
+  "version": "${version}",
+  "name": "Anytag (UNOFFICIAL)",
+  "description": "Place customizable floating labels on blocks.",
+  "authors": [
+    "Blatko1",
+    "JustHari01 (port)"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Anytag-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Anytag-1.21.1-Fabric-Port/issues"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

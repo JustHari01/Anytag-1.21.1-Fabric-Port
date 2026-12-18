@@ -1,0 +1,4 @@
+.gradle/
+build/
+isolated-server/
+.idea/

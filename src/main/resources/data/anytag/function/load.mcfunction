@@ -1,0 +1,1 @@
+tellraw @a [{"text":"Anytag (UNOFFICIAL)","color":"gold"},{"text":" loaded. ","color":"gray"},{"text":"(source)","color":"aqua","clickEvent":{"action":"open_url","value":"https://github.com/JustHari01/Anytag-1.21.1-Fabric-Port"}}]
