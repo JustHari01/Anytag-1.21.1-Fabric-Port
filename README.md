@@ -1,6 +1,6 @@
-# Anytag (UNOFFICIAL) — Fabric 1.21.1
+# Anytag (UNOFFICIAL) â€” Fabric 1.21.1
 
-An unofficial Fabric package of [Anytag](https://modrinth.com/datapack/anytag) by Blatko1 for Minecraft Java 1.21.1. It is based on the upstream 1.20.5–1.21 datapack and is not endorsed by its author.
+An unofficial Fabric package of [Anytag](https://modrinth.com/datapack/anytag) by Blatko1 for Minecraft Java 1.21.1. It is based on the upstream 1.20.5â€“1.21 datapack and is not endorsed by its author.
 
 ## Features
 
@@ -12,7 +12,7 @@ Install Java 21, Fabric Loader 0.16.14 or newer, and Fabric API for Minecraft 1.
 
 ## Build and testing
 
-Run `gradlew.bat build` on Windows with Java 21. The JAR is written to `build/libs`. A dedicated Fabric 1.21.1 server loaded the pack and its recipe and passed synthetic label placement and recovery checks. Actual player interactions and client rendering have not been verified.
+Run `gradlew.bat build` on Windows with Java 21. The JAR is written to `build/libs`. A dedicated Fabric 1.21.1 server loaded the pack and its recipe and passed synthetic label placement and recovery checks. An automated survival player placed a named label on the test server. Manual interaction with the label and visual client rendering remain unverified.
 
 ## Credits and license
 

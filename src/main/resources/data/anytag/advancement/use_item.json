@@ -3,12 +3,19 @@
     "use_anytag_item": {
       "trigger": "minecraft:item_used_on_block",
       "conditions": {
-        "item": {
-          "items": "minecraft:firework_rocket",
-          "predicates": {
-            "minecraft:custom_data": {"anytag":{}}
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:firework_rocket",
+              "predicates": {
+                "minecraft:custom_data": {
+                  "anytag": {}
+                }
+              }
+            }
           }
-        }
+        ]
       }
     }
   },
